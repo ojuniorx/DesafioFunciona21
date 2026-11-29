@@ -2,7 +2,7 @@
   "app": "Desafio Funciona 21",
   "tipo": "conteudo",
   "versao": 1,
-  "atualizadoEm": "2026-11-27T00:50:54.845Z",
+  "atualizadoEm": "2026-11-29T13:55:46.964Z",
   "config": {
     "inicioDesafio": "2026-11-21",
     "metaAgua": 3,
@@ -175,7 +175,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vtkhwngdgv",
+          "texto": "Incluir salada no almoço e no jantar",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "3": {
       "agua": 3,
@@ -195,7 +202,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vucc26hz6i",
+          "texto": "Não ingerir nada de açúcar",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "4": {
       "agua": 3,
@@ -215,7 +229,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vvar6nel45",
+          "texto": "Fazer 30min de atividade física diferente da que já esteja acostumada fazer e mandar foto",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "5": {
       "agua": 3,
@@ -235,7 +256,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vw9fcztbg6",
+          "texto": "Dormir até às 23h e ter pelo menos 7h de sono",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "6": {
       "agua": 3,
@@ -261,7 +289,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vx7u8s90qa",
+          "texto": "Fazer compras na feira de legumes e verduras e mandar foto no grupo do WhatsApp",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "7": {
       "agua": 3,
@@ -281,7 +316,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vyqadxpor7",
+          "texto": "Dia sem refrigerante e sem açúcar",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "8": {
       "agua": 3,
@@ -307,7 +349,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1vzcjsj4kt8",
+          "texto": "Comer 4 frutas diferentes ao longo do dia",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "9": {
       "agua": 3,
@@ -333,7 +382,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w04btyslpk",
+          "texto": "Jantar até 19:30 e ser uma refeição leve",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "10": {
       "agua": 3,
@@ -359,7 +415,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w0whbpydct",
+          "texto": "Fazer os lanches e não beliscar",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "11": {
       "agua": 3,
@@ -385,7 +448,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w1r73rjejh",
+          "texto": "Trocar sempre, fritura por grelhado ou assado",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "12": {
       "agua": 3,
@@ -411,7 +481,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w2qbsc2sl3",
+          "texto": "Mastigar devagar - mínimo de 10x a cada garfada",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "13": {
       "agua": 3,
@@ -437,7 +514,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w3kuh8b0qt",
+          "texto": "2L de água até meio dia e registrar via foto no WhatsApp.",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "14": {
       "agua": 3,
@@ -463,7 +547,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w409gr8wvj",
+          "texto": "Zerar ingestão de farinha branca",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "15": {
       "agua": 3,
@@ -495,7 +586,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w4jged8fya",
+          "texto": "Incluir proteína em todas as refeições",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "16": {
       "agua": 3,
@@ -527,7 +625,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w5b0j6g5yj",
+          "texto": "Excluir totalmente ultraprocessados",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "17": {
       "agua": 3,
@@ -553,7 +658,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w6bmylyuvf",
+          "texto": "Fazer uma receita saudável de sua preferência e compartilhar no WhatsApp com os demais",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "18": {
       "agua": 3,
@@ -591,7 +703,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1w7fjrk27bq",
+          "texto": "Fazer boas escolhas fora de casa",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "19": {
       "agua": 3,
@@ -617,7 +736,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1wbrxgyx5eo",
+          "texto": "Tomar suco detox pela manhã (Couve, Beterraba, cenoura, laranja ou limão e ortelã)",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "20": {
       "agua": 3,
@@ -655,7 +781,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1wdle947kqh",
+          "texto": "Fica 24 sem doces e chocolate 🍫",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     },
     "21": {
       "agua": 3,
@@ -687,7 +820,14 @@
           "link": ""
         }
       ],
-      "alimentares": []
+      "alimentares": [
+        {
+          "id": "mx1wec5fnzmea",
+          "texto": "Desafio final: montar um prato nota 10 e contar o que mudou e mandar no WhatsApp",
+          "treinoId": "",
+          "link": ""
+        }
+      ]
     }
   }
 }
