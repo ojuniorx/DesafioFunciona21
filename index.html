@@ -1881,15 +1881,40 @@ async function telaConfig(){
   '</div>';
 }
 
-function salvarConfiguracoes(){
-  const senha = $("cfgSenha").value.trim();
-  if(!senha){ alert("A senha não pode ficar vazia."); return; }
-  estado.config.senhaProfessor = senha;
-  estado.config.inicioDesafio = $("cfgInicio").value || estado.config.inicioDesafio;
-  const agua = Number($("cfgAgua").value);
-  estado.config.metaAgua = (isNaN(agua) || agua <= 0) ? 3 : agua;
+// Copia o que está digitado na aba Configurações para estado.config.
+// Serve para "Salvar configurações" E para "Publicar para os alunos":
+// assim é impossível publicar com a data antiga por não ter salvo antes.
+function lerCamposConfig(){
+  if($("cfgSenha") && $("cfgSenha").value.trim()) estado.config.senhaProfessor = $("cfgSenha").value.trim();
+  if($("cfgInicio") && $("cfgInicio").value) estado.config.inicioDesafio = $("cfgInicio").value;
+  if($("cfgAgua")){
+    const agua = Number($("cfgAgua").value);
+    if(!isNaN(agua) && agua > 0) estado.config.metaAgua = agua;
+  }
+  if($("cfgGhDono"))   estado.config.ghDono   = $("cfgGhDono").value.trim();
+  if($("cfgGhRepo"))   estado.config.ghRepo   = $("cfgGhRepo").value.trim();
+  if($("cfgGhCaminho")) estado.config.ghCaminho = $("cfgGhCaminho").value.trim() || "dados.json";
+  if($("cfgGhBranch")) estado.config.ghBranch = $("cfgGhBranch").value.trim() || "main";
+  if($("cfgGhToken"))  salvarTokenGH($("cfgGhToken").value);
+  if($("cfgNuvemUrl")) estado.config.nuvemUrl = $("cfgNuvemUrl").value.trim();
+}
+
+async function salvarConfiguracoes(){
+  $("cfgSenha").value = $("cfgSenha").value.trim();
+  if(!$("cfgSenha").value){ alert("A senha não pode ficar vazia."); return; }
+  lerCamposConfig();
   salvar();
-  alert("Configurações salvas.");
+
+  // Publica automaticamente para os alunos, para a mudança (ex.: data de início)
+  // realmente chegar aos celulares. Antes, "Salvar configurações" só gravava
+  // neste aparelho e o aluno nunca recebia a nova data.
+  const g = ghInfo();
+  if(g.dono && g.repo && tokenGH()){
+    mostrarSync("Configurações salvas. Publicando para os alunos...", true);
+    await publicarConteudo();   // mostra o resultado da publicação logo abaixo
+  }else{
+    alert("Configurações salvas neste aparelho.\n\nPara os alunos receberem a mudança, preencha os dados do GitHub no cartão “Sincronizar com os alunos” e toque em “Publicar para os alunos”.");
+  }
   render();
 }
 
@@ -2173,6 +2198,9 @@ function salvarSincronizacao(){
 
 // PUBLICAR: envia o conteúdo para o repositório do GitHub (só o professor)
 async function publicarConteudo(){
+  // Garante que a data/água digitadas na tela entrem no que será publicado
+  lerCamposConfig();
+  salvar();
   const g = ghInfo();
   const t = tokenGH();
   if(!g.dono || !g.repo){ mostrarSync("Preencha o usuário e o repositório do GitHub.", false); return; }
@@ -2576,7 +2604,7 @@ document.addEventListener("click", async function(ev){
   if(acao === "excluirTodosResultados"){ excluirTodosResultados(); return; }
 
   // --- Configurações ---
-  if(acao === "salvarConfig"){ salvarConfiguracoes(); return; }
+  if(acao === "salvarConfig"){ await salvarConfiguracoes(); return; }
   if(acao === "exportarBackup"){ await exportarBackup(); return; }
   if(acao === "importarBackup"){ $("inputImportBackup").click(); return; }
   if(acao === "apagarTudo"){ await apagarTudo(); return; }
