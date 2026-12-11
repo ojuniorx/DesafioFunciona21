@@ -2,7 +2,7 @@
   "app": "Desafio Funciona 21",
   "tipo": "conteudo",
   "versao": 1,
-  "atualizadoEm": "2026-12-11T17:03:54.655Z",
+  "atualizadoEm": "2026-12-11T17:15:31.285Z",
   "config": {
     "inicioDesafio": "2026-11-21",
     "metaAgua": 3,
@@ -151,7 +151,7 @@
       "alimentares": [
         {
           "id": "mwy2bo00tt9sk",
-          "texto": "Fazer compras na feira de legumes e verduras e mandar foto no grupo do WhatsApp",
+          "texto": "Incluir salada no jantar e registrar por foto no WhatsApp",
           "treinoId": "",
           "link": ""
         }
@@ -178,7 +178,7 @@
       "alimentares": [
         {
           "id": "mx1vtkhwngdgv",
-          "texto": "Incluir salada no almoço e no jantar",
+          "texto": "Fazer compras na feira de legumes e verduras e mandar foto no grupo do WhatsApp",
           "treinoId": "",
           "link": ""
         }
