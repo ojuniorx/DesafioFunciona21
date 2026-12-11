@@ -2,9 +2,9 @@
   "app": "Desafio Funciona 21",
   "tipo": "conteudo",
   "versao": 1,
-  "atualizadoEm": "2026-12-11T17:15:31.285Z",
+  "atualizadoEm": "2026-12-11T17:55:29.027Z",
   "config": {
-    "inicioDesafio": "2026-11-21",
+    "inicioDesafio": "2026-12-11",
     "metaAgua": 3,
     "totalDias": 21,
     "ghDono": "ojuniorx",
