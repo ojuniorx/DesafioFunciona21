@@ -2,7 +2,7 @@
   "app": "Desafio Funciona 21",
   "tipo": "conteudo",
   "versao": 1,
-  "atualizadoEm": "2026-11-29T13:55:46.964Z",
+  "atualizadoEm": "2026-12-11T17:03:54.655Z",
   "config": {
     "inicioDesafio": "2026-11-21",
     "metaAgua": 3,
@@ -71,7 +71,7 @@
     {
       "id": "mwqod9z3i2mer",
       "titulo": "Hidratação e café da manhã",
-      "descricao": "Beba um copo de água ao acordar.\n\nCafé da manhã sugerido: ovos mexidos + 1 fruta + café sem açúcar.\n\nEvite refrigerantes durante os 21 dias.",
+      "descricao": "Beba um copo de água ao acordar.\n\nEvite refrigerantes durante os 21 dias.\n\nAlmoço: monte seu prato\n\nMetade do seu prato deve ser composta por legumes e verduras.",
       "categoria": "Dica do dia",
       "anexo": {
         "tipo": "nenhum",
@@ -84,7 +84,7 @@
       "id": "mwy23gkque7eu",
       "titulo": "Café da Manhã ☕️",
       "categoria": "Semana 1",
-      "descricao": "☀️ CAFÉ DA MANHÃ\n\n\nEscolha os alimentos que você tem disponível em casa e monte seu café da manhã de acordo com sua preferência.\n\nNão é necessário consumir todos os alimentos ou seguir uma combinação fixa. As opções são sugestões para facilitar suas escolhas e tornar sua alimentação mais variada.\n\n1. ESCOLHA UMA OPÇÃO DE CARBOIDRATO\n\n- Pão integral\n- Cuscuz\n- Tapioca\n- Macaxeira\n- Inhame\n- Batata-doce\n- Aveia\n\n2. ESCOLHA UMA OPÇÃO DE PROTEÍNA\n\n- Ovos\n- Frango desfiado\n- Queijo\n- Iogurte natural\n\n3. ESCOLHA UMA FRUTA\n\n- Banana\n- Maçã\n- Mamão\n- Melão\n- Laranja\n- Manga\n- Abacaxi\n\nSOMENTES \n- Chia \n- Linhaça \n- Gergilin \n- Abóbora \n\n 4. SUGESTÕES DE PREPARAÇÕES\n\nOpção 1 — Cuscuz com ovos\nCuscuz acompanhado de ovos mexidos ou cozidos e uma fruta.\n\nOpção 2 — Pão com ovo\nPão integral com ovo preparado da forma que preferir, acompanhado de mamão ou outra fruta.\n\nOpção 3 — Macaxeira com frango\nMacaxeira cozida acompanhada de frango desfiado.\n\nOpção 4 — Tapioca com queijo\nTapioca recheada com queijo, acompanhada de banana ou outra fruta.\n\nOpção 5 — Iogurte com frutas\nIogurte natural com aveia e frutas picadas.\n\nOpção 6 — Inhame com ovos\nInhame cozido acompanhado de ovos mexidos.\n\nOpção 7 — Pão com frango\nPão recheado com frango desfiado, podendo acrescentar tomate ou outros vegetais.\n\nOpção 8 — Vitamina de frutas\nVitamina preparada com fruta e leite ou bebida de preferência, podendo acrescentar aveia.\n\nORIENTAÇÃO\n\nCombine os alimentos de acordo com sua fome, rotina e disponibilidade.\n\nO café da manhã pode ser simples, mas procure incluir variedade e, sempre que possível, uma fonte de proteína.\n\nNão precisa comprar alimentos específicos para participar do desafio. Utilize o que já faz parte da sua alimentação e faça escolhas conscientes.\n\n💚 Alimentação saudável é aquela que cabe na sua rotina e pode ser mantida ao longo do tempo.",
+      "descricao": "☀️ CAFÉ DA MANHÃ\n\n\nEscolha os alimentos que você tem disponível em casa e monte seu café da manhã de acordo com sua preferência.\n\nNão é necessário consumir todos os alimentos ou seguir uma combinação fixa. As opções são sugestões para facilitar suas escolhas e tornar sua alimentação mais variada.\n\n1. ESCOLHA UMA OPÇÃO DE CARBOIDRATO\n\n- Pão integral\n- Cuscuz\n- Tapioca\n- Macaxeira\n- Inhame\n- Batata-doce\n- Aveia\n\n2. ESCOLHA UMA OPÇÃO DE PROTEÍNA\n\n- Ovos\n- Frango desfiado ou assado\n- Atum\n- Queijo\n- Iogurte natural\n\n3. ESCOLHA UMA FRUTA\n\n- Banana\n- Maçã\n- Mamão\n- Melão\n- Laranja\n- Manga\n- Abacaxi\n\nSOMENTES \n- Chia \n- Linhaça \n- Gergilin \n- Abóbora \n\n 4. SUGESTÕES DE PREPARAÇÕES\n\nOpção 1 — Cuscuz com ovos\nCuscuz acompanhado de ovos mexidos ou cozidos e uma fruta.\n\nOpção 2 — Pão com ovo\nPão integral com ovo preparado da forma que preferir, acompanhado de mamão ou outra fruta.\n\nOpção 3 — Macaxeira com frango\nMacaxeira cozida acompanhada de frango desfiado.\n\nOpção 4 — Tapioca com queijo\nTapioca recheada com queijo, acompanhada de banana ou outra fruta.\n\nOpção 5 — Iogurte com frutas\nIogurte natural com aveia e frutas picadas.\n\nOpção 6 — Inhame com ovos\nInhame cozido acompanhado de ovos mexidos.\n\nOpção 7 — Pão com frango\nPão recheado com frango desfiado, podendo acrescentar tomate ou outros vegetais.\n\nOpção 8 — Vitamina de frutas\nVitamina preparada com fruta e leite ou bebida de preferência, podendo acrescentar aveia.\n\nORIENTAÇÃO\n\nCombine os alimentos de acordo com sua fome, rotina e disponibilidade.\n\nO café da manhã pode ser simples, mas procure incluir variedade e, sempre que possível, uma fonte de proteína.\n\nNão precisa comprar alimentos específicos para participar do desafio. Utilize o que já faz parte da sua alimentação e faça escolhas conscientes.\n\n💚 Alimentação saudável é aquela que cabe na sua rotina e pode ser mantida ao longo do tempo.",
       "anexo": {
         "tipo": "imagem",
         "url": "",
@@ -151,7 +151,7 @@
       "alimentares": [
         {
           "id": "mwy2bo00tt9sk",
-          "texto": "Tomar 1,5 L de água pela manhã",
+          "texto": "Fazer compras na feira de legumes e verduras e mandar foto no grupo do WhatsApp",
           "treinoId": "",
           "link": ""
         }
@@ -292,7 +292,7 @@
       "alimentares": [
         {
           "id": "mx1vx7u8s90qa",
-          "texto": "Fazer compras na feira de legumes e verduras e mandar foto no grupo do WhatsApp",
+          "texto": "Tomar 1,5 L de água até 11h da manhã e registrar foto no WhatsApp",
           "treinoId": "",
           "link": ""
         }
